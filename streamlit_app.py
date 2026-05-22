@@ -19,8 +19,8 @@ import io
 # Cấu hình trang web giao diện điện thoại cho đẹp
 st.set_page_config(page_title="Bộ Lọc Hồ Sơ SASPA", page_icon="📊", layout="centered")
 
-st.title("📊 Bộ Lọc & Tổng Hợp Hồ Sơ")
-st.write("Được thiết kế riêng để xử lý báo cáo từ DiscordChatExporter.")
+st.title("📊 Bộ Lọc & Tổng Hợp Hồ Sơ DOC ")
+st.write("Được thiết kế riêng để xử lý báo cáo từ Im Mikeyy.")
 st.markdown("---")
 
 def chuan_hoa_ten(text):
